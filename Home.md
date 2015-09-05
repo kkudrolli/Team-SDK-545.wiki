@@ -1,4 +1,3 @@
-Team SDK 545
 
 Welcome to the Team-SDK-545 wiki!
 
