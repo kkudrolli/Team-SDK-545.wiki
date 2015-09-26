@@ -3,9 +3,14 @@ Initial project tasks (Week of 9/14/2015):
 - Video unit (HDMI): Sohil
 - Ethernet subsystem: DJ
 
-On-deck (Week of 9/21/2015 - tentative):
+Week of 9/21/2015:
 - C-level simulation of Neural Network hardware
   - I/O and main: Kais
   - Tiles: Sohil
   - Memory: DJ
   - Backprop: ...next week
+
+Week of 9/28/15:
+ - PCIe - DJ
+ - MNIST, finish Image IO, change bitmap to vector: Kais
+ - Backprop: Sohil 
