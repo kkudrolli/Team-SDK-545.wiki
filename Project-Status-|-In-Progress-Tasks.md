@@ -12,5 +12,6 @@ Week of 9/21/2015:
 
 Week of 9/28/15:
  - PCIe - DJ
- - MNIST, finish Image IO, change bitmap to vector: Kais
+ - MNIST, finish Image IO to read in MNIST: Kais
  - Backprop: Sohil 
+ - All: Lab 3
