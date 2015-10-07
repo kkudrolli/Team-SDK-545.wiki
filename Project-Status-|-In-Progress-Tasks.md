@@ -15,3 +15,9 @@ Week of 9/28/15:
  - MNIST, finish Image IO to read in MNIST: Kais
  - Backprop: Sohil 
  - All: Lab 3
+
+Week of 10/5/15:
+- Kais: activation fns
+- DJ: integrate fwd prop
+- Sohil: start backprop
+- All: work on backprop and test on sat
