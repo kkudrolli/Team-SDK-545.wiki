@@ -14,3 +14,9 @@ Week of 9/28/15:
 Week of 10/5/15:
 - testing with MNIST training sets
 - starting RTL here
+
+CHECKPOINT - SCHEDULE UPDATE HERE
+What's done: I/O demo, pieces of simulator except backprop
+
+Week of 10/5/15:
+- finish simulator (activation fns, backprop, integrate, test)
