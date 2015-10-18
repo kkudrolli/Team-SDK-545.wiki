@@ -27,9 +27,33 @@ Week of 10/12/15:
 - experiment with simulator to finalize design
 - start design review, end of week (due 10/21)
 
+CHECKPOINT - SCHEDULE UPDATE HERE
+
 Week of 10/19/15:
 - finish design reviews
-- one tile working
+- sim environment for RTL (tb's)
+- work on tile, control unit, weight file
 
 Week of 10/26/15:
-- in tb, be able to pass images thru fwd prop (control unit, weight file working)
+- integrate pieces for forward prop
+
+Week of 11/2/15:
+- backprop unit
+- weight update
+- integrate
+
+Week of 11/9/15:
+- backprop unit + system (on the board)
+- webcam feed
+
+Week of 11/16/15:
+- backprop unit
+
+Week of 11/23/15:
+- demo
+
+Week of 11/30/15:
+- demo
+- buffer week
+- final write up and presentation
+
