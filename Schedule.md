@@ -48,9 +48,12 @@ Week of 11/9/15:
 
 Week of 11/16/15:
 - backprop unit
+- webcam
 
 Week of 11/23/15:
 - demo
+- buffer week
+- final write up and presentation
 
 Week of 11/30/15:
 - demo
